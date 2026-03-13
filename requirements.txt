@@ -1,0 +1,8 @@
+requests
+pandas
+seaborn
+matplotlib
+scikit-learn
+jupyter
+python-dotenv
+streamlit
